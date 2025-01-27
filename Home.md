@@ -18,3 +18,11 @@ knowledge and skills gained through prior knowledge to develop the required outc
 module and provide grounding for other subsequent modules such as Advanced Programming,
 Web Design and Programming and Machine learning. The following GAME attributes are
 addressed: Problem Solver, Effective Communicator, Adaptable.
+
+## Learning outcomes
+| Module Learning Outcomes |
+|--------------------------|
+| LO1: Summarise the basic principles of object-oriented program design |
+| LO2: Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions |
+| LO3: Demonstrate systematic testing of programmed solutions to identify and correct syntax, semantic and logical errors |
+| LO4: Present effective use of modelling standards to represent system structure, behaviour and interaction |
