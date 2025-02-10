@@ -12,3 +12,11 @@
 ## Output
 ![image](https://github.com/user-attachments/assets/1f42f1d0-761c-4a5d-a7e0-ff05396ad714)
 
+**Task 3
+## Input
+![image](https://github.com/user-attachments/assets/c47ebdda-1fd5-4ac6-9e9c-0fe4e2ff3215)
+
+## Output
+![image](https://github.com/user-attachments/assets/03dd9577-8a9d-43d2-9f19-0454c38ebd33)
+
+
