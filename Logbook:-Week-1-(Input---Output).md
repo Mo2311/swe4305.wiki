@@ -1,2 +1,14 @@
 **Task 1**
-In the first task, 
+## Input
+![image](https://github.com/user-attachments/assets/bf45c1de-0732-4cb4-b4a4-ebc90376c45d)
+
+## Output
+![image](https://github.com/user-attachments/assets/0b1c5a98-5c70-40b3-b2fb-a1edef7e2583)
+
+**Task 2
+## Input
+![image](https://github.com/user-attachments/assets/4921c24f-8422-4eb4-bcdb-83017226ec80)
+
+## Output
+![image](https://github.com/user-attachments/assets/1f42f1d0-761c-4a5d-a7e0-ff05396ad714)
+
