@@ -3,10 +3,10 @@ World!" to the screen. Compile and execute the program to check that it works as
 Commit and push your changes to Main.java to your repository.**
 
 
-** Input**
+Input
 ![image](https://github.com/user-attachments/assets/bf45c1de-0732-4cb4-b4a4-ebc90376c45d)
 
-** Output
+Output
 ![image](https://github.com/user-attachments/assets/0b1c5a98-5c70-40b3-b2fb-a1edef7e2583)
 
 ## Task 2
