@@ -9,11 +9,14 @@ Input
 Output
 ![image](https://github.com/user-attachments/assets/0b1c5a98-5c70-40b3-b2fb-a1edef7e2583)
 
-## Task 2
-** Input
+**Task 2: Now amend Main.java to enable the program to enter a user's name and store in a variable.
+Change the output of "Hello World!" so that the program outputs a personal greeting to the name
+entered (for example "Hello Simon!").**
+
+ Input
 ![image](https://github.com/user-attachments/assets/4921c24f-8422-4eb4-bcdb-83017226ec80)
 
-** Output
+Output
 ![image](https://github.com/user-attachments/assets/1f42f1d0-761c-4a5d-a7e0-ff05396ad714)
 
 ## Task 3
