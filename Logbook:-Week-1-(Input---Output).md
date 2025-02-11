@@ -30,3 +30,39 @@ Commit and push your changes to Main.java to your repository.
 ** Output
 ![image](https://github.com/user-attachments/assets/6040e115-6c51-421e-9a3a-9aed02313271)
 
+## Task 5
+** Input
+![image](https://github.com/user-attachments/assets/3ea7e674-21a0-4c14-b416-8daf70bf9ce7)
+
+**Output
+![image](https://github.com/user-attachments/assets/34f83107-3873-4407-b5bf-6b2d1ca62426)
+
+## Task 6
+** Input
+![image](https://github.com/user-attachments/assets/fc00f4a0-ebed-46be-ab6b-027b296dc445)
+
+**Output
+![image](https://github.com/user-attachments/assets/74934427-07eb-4828-8598-c07a2974e764)
+
+##Task 7
+**Input
+![image](https://github.com/user-attachments/assets/1346b1a6-c39a-4d85-8dcc-365a9376dc7f)
+
+**Output
+![image](https://github.com/user-attachments/assets/f3d1a602-be81-4778-9538-cfded396741d)
+
+## Task 8
+** Input
+![image](https://github.com/user-attachments/assets/5238becc-19b7-4623-a2cb-4d713548c707)
+
+**Output
+![image](https://github.com/user-attachments/assets/5a4aca14-413d-40ed-9c49-dc48cbb41bc4)
+
+##Task 9
+** Input
+![image](https://github.com/user-attachments/assets/c4d1757b-95db-4029-8f56-f9bc81f69de9)
+
+** Output
+![image](https://github.com/user-attachments/assets/1a7dc765-4035-4025-9936-8bd4b7d71908)
+
+
