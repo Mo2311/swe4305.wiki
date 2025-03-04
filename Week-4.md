@@ -1,46 +1,4 @@
-*Task 1: Module Class (Attributes: module name and module code)*
 
-Created a Module class with two attributes:
-module Name (stores the name of the module)
-module Code (stores the module's unique code)
-These attributes are passed through the constructor.
-
-
-<img width="952" alt="week 4 ex1" src="https://github.com/user-attachments/assets/36c439c0-ffa7-491c-868c-32fc230d0d9e" />
-
-
-
-*Task 2: Step 2: Course Class (Add an Array-list for modules)*
-
-Added an Array-list Module attribute in Course.
-Four Module objects are created and added to this list in the Course constructor.
-
-
-<img width="578" alt="2" src="https://github.com/user-attachments/assets/6469ec9d-e4b6-4337-be1d-9357e5972fad" />
-
-https://github.com/user-attachments/assets/c3d2458b-4452-4c14-8057-b3a88045bba6
-*Task 3: Modify the print method to display module details*
-
-The print Module Details method was added to the module to display the module name and code.
-
-
-<img width="617" alt="3" src="https://github.com/user-attachments/assets/c3d2458b-4452-4c14-8057-b3a88045bba6" />
-
-*Task 4: Add an integer array to the Student class to store marks*
-
-Student class now has an integer array of marks to store four marks.
-
-
-<img width="854" alt="4" src="https://github.com/user-attachments/assets/ecf422af-8343-4e26-90bb-d4a559dba6c8" />
-
-** Task 5:Assign a mark for each module**
-
-Each module in the Course class gets a corresponding mark.
-
-
-<img width="959" alt="5" src="https://github.com/user-attachments/assets/e998ef55-5878-4d4a-b4dd-003975d549c8" />
-
-https://github.com/user-attachments/assets/7a811442-71d5-4d60-b058-8411199bd32a
 *Task 1: Module Class (Attributes: module name and module code)*
 
 Created a Module class with two attributes:
