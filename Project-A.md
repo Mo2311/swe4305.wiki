@@ -30,3 +30,19 @@ Your task is to develop a basic java console application that will emulate the m
 *Exit*
 
 <img width="360" alt="exit" src="https://github.com/user-attachments/assets/c8c4ee45-f985-4fcc-bbf3-3228b60ae9a3" />
+
+*Output of adding song*
+
+<img width="434" alt="add-output" src="https://github.com/user-attachments/assets/caf805b7-6509-418d-96cc-950649546b4b" />
+
+*Output of deleting song*
+
+<img width="310" alt="delete-song" src="https://github.com/user-attachments/assets/6b839a4c-4c6e-42dd-a8d6-0e097a317f96" />
+
+*Output of playcount*
+
+<img width="530" alt="output-playcount" src="https://github.com/user-attachments/assets/2de873d0-5898-4a89-9bf5-d235c97eddcf" />
+
+*Output of print all song*
+
+<img width="494" alt="output-printallsong" src="https://github.com/user-attachments/assets/92b5d34d-0c25-4ce9-8018-a1e63d27684c" />
