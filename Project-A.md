@@ -46,3 +46,15 @@ Your task is to develop a basic java console application that will emulate the m
 *Output of print all song*
 
 <img width="494" alt="output-printallsong" src="https://github.com/user-attachments/assets/92b5d34d-0c25-4ce9-8018-a1e63d27684c" />
+
+**Test 1**
+
+<img width="912" alt="Screenshot test-1" src="https://github.com/user-attachments/assets/56bc3d9a-5f6a-41f1-b2d3-55fc462c7e6f" />
+
+**Test 2**
+
+<img width="902" alt="screenshot test-2" src="https://github.com/user-attachments/assets/dc42b9fe-4533-4adb-b661-6a06cc0100f7" />
+
+**Test 3**
+
+<img width="919" alt="Screenshot test-3" src="https://github.com/user-attachments/assets/b302f1be-0358-43ae-8072-123029f93892" />
