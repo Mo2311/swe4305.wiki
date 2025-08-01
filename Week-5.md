@@ -44,6 +44,4 @@ Call the run method to execute all tests
 **The output **
 
 
-<img width="959" alt="the output " src="https://github.com/user-attachments/assets/df0ceb26-c402-422c-8ba0-18342b8d3289" />
-
 <img width="908" height="240" alt="image" src="https://github.com/user-attachments/assets/db23d166-057f-48e1-a52f-b5b101445d65" />
