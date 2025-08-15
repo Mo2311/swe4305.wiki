@@ -1,77 +1,47 @@
-*1: No Song Duplication Check When Adding*
 
-*Limitation:*
+**1. Duplicate Song Entries Allowed**
 
-Currently, a user can add duplicate songs (same title and artist) multiple times, which could clutter the list and confuse users.
+* **Current Issue:** The application lets users add the exact same song (identical title and artist) multiple times. This can lead to unnecessary repetition in the library.
+* **Suggested Improvement:** Add a check before inserting a new song to see if an entry with the same title and artist already exists. If found, display a message instead of adding it again.
+* **Reasoning:** Preventing duplicates keeps the music collection tidy, avoids redundancy, and makes browsing smoother for the user.
 
-*Useful Extension:*
 
-Before adding a song, check if a song with the same title and artist already exists. If so, notify the user instead of adding it again.
 
-*Justification:*
+**2. No Data Retention Between Sessions**
 
-This would keep the song list organised and clean, making it easier for users to browse and manage their music.
+* **Current Issue:** The song list exists only while the program is running. Once the application is closed, all data is lost.
+* **Suggested Improvement:** Implement file storage (such as `.txt` or `.csv`) or use serialisation so that the song list is saved and reloaded when the app starts.
+* **Reasoning:** Persistent storage ensures that users can return to their library exactly as they left it, which is essential for a functional and reliable music application.
 
-*2. No Persistent Storage (Data is Lost After Exit)*
 
-*Limitation:*
 
-When the user closes the app, all songs are lost because they are only stored in memory.
-*Useful Extension:*
+**3. Limited Search Capabilities**
 
-Implement file-based saving (like saving to a .txt or .csv file) or serialisation so that the list of songs persists between sessions.
+* **Current Issue:** Users can only remove a song by entering its exact title. There’s no way to search by artist, partial song title, or view specific song information.
+* **Suggested Improvement:** Introduce a flexible search system that allows:
 
-*Justification:*
+  * Searching by song title (including partial matches)
+  * Searching by artist name
+  * Viewing complete song details from the search results
+* **Reasoning:** Enhanced search makes it much easier for users to locate and explore songs, aligning the app more closely with the convenience of modern music services.
 
-Users expect their music library to remain available even after closing and reopening the app — this is critical for any real-world application.
 
-*3. Limited Song Search Functionality*
 
-*Limitation:*
+**4. Play Count Cannot Be Changed**
 
-Users can only remove a song by typing its exact title — no search by artist, partial title match, or view song details individually.
+* **Current Issue:** After a song is added, its play count remains static, with no way to simulate listening to the song.
+* **Suggested Improvement:** Add a “Play Song” option that increases the selected track’s play count by one each time it’s used.
+* **Reasoning:** In a real-world streaming platform, tracking the number of plays is important. Allowing users to update this value makes the program more interactive and realistic.
 
-*Useful Extension:*
 
-Implement a search feature allowing users to search:
 
-By song title (partial matches allowed)
+**5. No Sorting or Ranking Options**
 
-By artist name
+* **Current Issue:** Songs are displayed in the sequence they were added, without the ability to reorder them.
+* **Suggested Improvement:** Introduce sorting features such as:
 
-View a song's full details easily
-*Justification:*
+  * Sort by play count (highest first)
+  * Sort alphabetically by artist name
+  * Sort alphabetically by song title
 
-This would make it much more user-friendly and realistic, just like Spotify or Apple Music, where search is a key feature.
 
-*4. No Ability to Update Play Count*
-
-*Limitation:*
-
-The play count of a song is fixed after being added. Users can't simulate playing a song or updating its play count.
-
-*Useful Extension:*
-
-Add an option like "Play a Song", where selecting a song increments its play count by 1.
-
-*Justification:*
-
-In a real streaming app, tracking how many times a song has been played is essential, and being able to simulate this would make your app more dynamic and interactive.
-
-*5. No Sorting or Ranking of Songs*
-8Limitation:*
-
-Songs are printed in the order they were added, with no way to sort by popularity (play count), artist name, or alphabetical order.
-
-*Useful Extension:*
-
-Allow users to sort songs by:
-
-Play count (highest to lowest)
-
-Artist name (A-Z)
-
-Song title (A-Z)
-
-Justification:
-Sorting would help users quickly find popular tracks or browse the library more efficiently, improving the user experience dramatically.
