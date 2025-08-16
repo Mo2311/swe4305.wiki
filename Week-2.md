@@ -55,32 +55,24 @@ The previous multiplication table program has been extended to allow the user to
 
 <img width="940" height="220" alt="image" src="https://github.com/user-attachments/assets/bdf856cf-4ac6-4f24-8f7b-8aea44384c46" />
 
+<img width="940" height="267" alt="image" src="https://github.com/user-attachments/assets/e37f2fb4-79c6-40e5-b4e0-bb0a1224e23f" />
 
 
 *Task 7: Exam Mark to Grade Conversion*
 
-A new program has been implemented that asks the user to enter an exam mark (0-100). The program then uses conditional statements to determine the corresponding grade and prints it. The grading system follows a standard classification such as:
-90-100 → A
-80-89 → B
-70-79 → C
-60-69 → D
-50-59 → E
-Below 50 → F (Fail)
-The program ensures the entered mark is within the valid range (0-100) and provides an error message for invalid inputs.
+A new program has been implemented that asks the user to enter an exam mark (0-100). The program then uses conditional statements to determine the corresponding grade and prints it.
 
+<img width="722" height="248" alt="image" src="https://github.com/user-attachments/assets/60c8a93f-0c47-4b21-a6ba-7565134fa954" />
 
-<img width="959" alt="week 2 thr gread" src="https://github.com/user-attachments/assets/c5daa8e9-2595-4519-82b6-338e0ab65069" />
+<img width="940" height="58" alt="image" src="https://github.com/user-attachments/assets/4aec7e68-b746-423f-9e10-46d6adcd6ce0" />
 
-<img width="959" alt="week2 output of the gread" src="https://github.com/user-attachments/assets/55b3967a-a60c-4f00-8953-048b117488ab" />
 
 *Task 8: Printing Only Even Numbers*
 
 A loop that runs 10 times has been implemented, printing only even numbers. The program uses the modulus operator (%) to check if a number is even before printing it. The output consists of:
-0  
-2  
-4  
-6  
-8  
-10  
 
-<img width="954" alt="week 2 the even numbers" src="https://github.com/user-attachments/assets/56f530fc-80d4-4ead-8a5a-938cde9930b7" />
+<img width="940" height="261" alt="image" src="https://github.com/user-attachments/assets/b5c35ea0-b714-44e9-bf57-94a7ffc32fc1" />
+
+
+<img width="940" height="63" alt="image" src="https://github.com/user-attachments/assets/ed78d53b-6d24-4a4e-9914-841b1bbc2adb" />
+
