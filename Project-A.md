@@ -49,12 +49,17 @@ Your task is to develop a basic java console application that will emulate the m
 
 **Test 1**
 
-<img width="912" alt="Screenshot test-1" src="https://github.com/user-attachments/assets/56bc3d9a-5f6a-41f1-b2d3-55fc462c7e6f" />
+<img width="940" height="301" alt="image" src="https://github.com/user-attachments/assets/60c23a12-5815-43da-8e6c-8171d4a2c279" />
 
 **Test 2**
 
-<img width="902" alt="screenshot test-2" src="https://github.com/user-attachments/assets/dc42b9fe-4533-4adb-b661-6a06cc0100f7" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2e040bf8-07d1-4bc7-b65d-c96daa6fea9e" />
+
 
 **Test 3**
 
-<img width="919" alt="Screenshot test-3" src="https://github.com/user-attachments/assets/b302f1be-0358-43ae-8072-123029f93892" />
+<img width="940" height="98" alt="image" src="https://github.com/user-attachments/assets/0d9b2477-372a-48cc-a5c2-6030f4489733" />
+
+**Test 4**
+
+<img width="940" height="254" alt="image" src="https://github.com/user-attachments/assets/e42b88b8-5e8a-433a-a8ce-735dd568c431" />
